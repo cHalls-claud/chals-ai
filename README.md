@@ -1,10 +1,13 @@
-# chals.ai — HALS$ AI OS
+# chals-ai
 
-Live: https://chals.ai
+Situs **HALS$ AI BLOCKCHAIN** dipublikasikan melalui GitHub Pages:
 
-©Halls — HALS$ AI BLOCKCHAIN Level 7 [7X]
-- $ Putih Mata Uang
-- © Hitam Crypto  
-- H 99 Asmaul Husna
+**Live:** https://challs-claud.github.io/chals-ai/
 
-Built with 99 Asmaul Husna.
+## Struktur
+
+- `index.html` — halaman utama, dengan CSS dan JavaScript tertanam.
+- `404.html` — halaman untuk URL yang tidak ditemukan.
+- `.nojekyll` — menonaktifkan pemrosesan Jekyll.
+- `.github/workflows/deploy.yml` — workflow GitHub Actions untuk deploy saat ada push ke `main`.
+- `chals-ai-final (3).zip` dan `chals-ai-files (3).zip` — arsip sumber asli.
